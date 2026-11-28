@@ -51,8 +51,7 @@ You can click the Preview link to take a look at your changes.
 
 ### 🎉 Fun Facts  
 - 🎵 I love coding while listening to chilly spiritual music.
-- ☕ Coffee keeps me alive!  
-- 🎮 I enjoy playing FC25.
+- ☕ Coffee keeps me alive!
 - 🌍 Always planning my next adventure! 
 
 ---
