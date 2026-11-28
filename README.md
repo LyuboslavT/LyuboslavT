@@ -7,7 +7,7 @@ You can click the Preview link to take a look at your changes.
 <h1 align="center">Hi there, I'm Lyuboslav Tsvetkovski! 👋</h1>
 
 <p align="center">
-🚀 Want to be a Developeр |💡 Tech Enthusiast| 🎯 Problem Solver
+💡 Tech Enthusiast | 🎯 Problem Solver
 </p>
 
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=lyuboslavt)
@@ -23,7 +23,7 @@ You can click the Preview link to take a look at your changes.
 
 ### 🌍 About Me  
 - 🏡 **Location:** Sofia, Bulgaria  
-- 💼 **Job:** SharePoint Engineer @ Microsoft  
+- 💼 **Job:** Cloud Engineer & Enterprise Application Owner @ Valantic GmbH  
 - 📧 **Email:** <tevetkovski.lyuboslav@gmail.com> 
 
 ---
